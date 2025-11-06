@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenFork Nutrition — Personalized Diet Planning</title>
+  <meta name="description" content="GreenFork Nutrition — healthy diet planning with a certified nutritionist. Personalized meal plans and tasty, balanced recipes.">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="icon" href="Images/logo.jpg" type="image/jpeg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "GreenFork Nutrition",
+    "image": ["Images/logo.jpg"],
+    "url": "https://<your-username>.github.io/mtm6201-midterm/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ottawa",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "telephone": "+1-555-0100",
+    "description": "Personalized nutrition coaching and meal planning."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container flex between center">
+      <a class="brand" href="index.html">
+        <img src="Images/logo.jpg" width="110" height="30" alt="GreenFork Nutrition logo">
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+      <label for="menu-toggle" class="menu-btn" aria-controls="menu" aria-expanded="false">Menu</label>
+
+      <nav aria-label="Primary" class="main-nav">
+        <ul id="menu" class="menu">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-text">
+        <h1 class="rise-in"><span class="eyebrow">Feel better</span> Eat better.</h1>
+        <p class="rise-in">Personalized plans that fit your life — not the other way around.</p>
+        <div class="cta-buttons rise-in">
+          <a class="btn primary pulse" href="contact.html">Book a Call</a>
+          <a class="btn ghost" href="team.html">Meet the Team</a>
+        </div>
+      </div>
+      <img
+        class="hero__img rise-in hero-media"
+        src="Images/young-woman-with-green-fit.png"
+        width="800" height="500"
+        alt="Smiling fit woman surrounded by fresh ingredients">
+    </section>
+
+    <section class="container features" aria-label="Highlights">
+      <article class="card rise-in">
+        <img loading="lazy" src="Images/fruits-vs-junk.png" width="700" height="500" alt="Fresh fruit and vegetables compared to junk food" />
+        <h3>Personalized Coaching</h3>
+        <p>One-on-one sessions tailored to your goals, habits and culture.</p>
+      </article>
+      <article class="card rise-in">
+        <img loading="lazy" src="Images/woman-drinking-water.png" width="700" height="500" alt="Woman drinking water after a workout" />
+        <h3>Flexible Meal Plans</h3>
+        <p>Weekly plans with easy swaps, leftovers and grocery lists.</p>
+      </article>
+      <article class="card rise-in">
+        <img loading="lazy" src="Images/orange-or-sandwich.png" width="700" height="500" alt="Healthy sandwich and orange slices" />
+        <h3>Evidence-Based</h3>
+        <p>Guidance rooted in peer-reviewed nutrition science — not fads.</p>
+      </article>
+    </section>
+
+    <section class="container cta">
+      <h2>Start your journey</h2>
+      <p>Book a free 15-minute intro call to see if we’re a fit.</p>
+      <a class="btn primary pulse" href="contact.html">Get Started</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container grid three">
+      <div>
+        <h3>GreenFork</h3>
+        <p>Balanced, tasty meals with science-backed guidance.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="contact">
+          <li><a href="mailto:hello@greenfork.example">hello@greenfork.example</a></li>
+          <li><a href="tel:+15550100">+1 555-0100</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <ul class="social">
+          <li><a href="#" aria-label="Follow on Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Follow on TikTok">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="tiny">&copy; <span id="year"></span> GreenFork Nutrition.</p>
+    <p class="tiny">Prototype inspired by “Nutritionist - Light Theme Healthy Diet Planning Website UI Design Template” by <strong>Praha</strong> — <a href="https://www.figma.com/design/DLi8jC3pzMRWrOCmHuHLR5/Nutritionist---Light-Theme-Healthy-Diet-Planning-Website-UI-Design-Template---FREE-Editable----Community-?node-id=18-256&p=f">Figma Community file</a>.</p>
+  </footer>
+  <script>
+    const checkbox = document.getElementById('menu-toggle');
+    const label = document.querySelector('label.menu-btn');
+    if (checkbox && label) {
+      function sync(){ label.setAttribute('aria-expanded', checkbox.checked ? 'true' : 'false'); }
+      checkbox.addEventListener('change', sync); sync();
+    }
+    const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
